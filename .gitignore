@@ -1,0 +1,26 @@
+.rocketride/
+
+# Secrets
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Python
+backend/venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/**/*.pyc
+backend/.pytest_cache/
+backend/artifacts/
+
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# IDE / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
