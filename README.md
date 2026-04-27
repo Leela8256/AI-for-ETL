@@ -1,4 +1,4 @@
-# Pipeline Copilot
+# AI for ETL
 
 Demo app that turns a natural-language prompt into a **scraped dataset**, **dbt-style SQL artifacts** (raw → staging → mart), and **live validation** in PostgreSQL, with a **React** UI that streams progress over **Server-Sent Events (SSE)**.
 
